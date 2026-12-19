@@ -1,0 +1,31 @@
+{
+  "username": "your-username",
+  "name": "Ashish Nain",
+  "shortName": "ASHISH",
+  "role": "Web developer building cinematic websites, apps and brands",
+  "location": "Cheeka, India",
+  "photo": "profile/photo.jpg",
+  "about": [
+    { "message": "feat: building NovaSpark and LeadOrbit, my growth ventures", "date": "today" },
+    { "message": "learn: levelling up from junior to senior developer", "date": "this week" },
+    { "message": "ship: Miny Mart, an e-commerce site with a liquid glass UI", "date": "last month" },
+    { "message": "init: started building for the web", "date": "2024" }
+  ],
+  "stack": ["HTML5", "CSS", "JavaScript", "TypeScript", "React", "Next.js", "Node.js", "Tailwind CSS", "Three.js", "GSAP", "Android", "Git", "GitHub", "Figma", "Vercel", "Firebase"],
+  "projects": [
+    { "name": "apex-gym", "url": "https://github.com/your-username/apex-gym", "description": "Cinematic gym website with a live 3D hero scene and scroll-driven animation.", "language": "JavaScript", "tags": ["three.js", "gsap", "scrolltrigger"] },
+    { "name": "bmw-m5-showcase", "url": "https://github.com/your-username/bmw-m5-showcase", "description": "Immersive BMW M5 promo site with a stylised 3D car and an interactive configurator.", "language": "JavaScript", "tags": ["three.js", "gsap", "3d"] },
+    { "name": "novanotes", "url": "https://github.com/your-username/novanotes", "description": "Premium notes app in a single HTML file, with glassmorphism and light and dark modes.", "language": "HTML", "tags": ["glassmorphism", "notes", "single-file"] },
+    { "name": "miny-mart", "url": "https://github.com/your-username/miny-mart", "description": "E-commerce storefront with a custom brand palette and liquid glass styling.", "language": "HTML", "tags": ["ecommerce", "ui", "css"] }
+  ],
+  "links": [
+    { "label": "Instagram", "handle": "@your-handle", "url": "https://instagram.com/your-handle", "icon": "instagram" },
+    { "label": "GitHub", "handle": "@your-username", "url": "https://github.com/your-username", "icon": "github" },
+    { "label": "LinkedIn", "handle": "your-name", "url": "https://linkedin.com/in/your-name", "icon": "linkedin" },
+    { "label": "Email", "handle": "you@example.com", "url": "mailto:you@example.com", "icon": "mail" }
+  ],
+  "colors": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "ramp": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
+    "dark":  { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "ramp": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"] }
+  }
+}
