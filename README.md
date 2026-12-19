@@ -64,16 +64,16 @@
 </p>
 
 <p align="center">
-  <a href="https://instagram.com/your-handle">
+  <a href="https://instagram.com/ashishdass.i">
     <img src="profile/cards/link-1-light.svg" width="23%">
   </a>
   <a href="https://github.com/ashish-cryptolix">
     <img src="profile/cards/link-2-light.svg" width="23%">
   </a>
-  <a href="https://linkedin.com/in/ashish-nain">
+  <a href="https://www.linkedin.com/in/ashish-nain-71244044b/">
     <img src="profile/cards/link-3-light.svg" width="23%">
   </a>
-  <a href="mailto:you@example.com">
+  <a href="mailto:aiashish720@gmail.com">
     <img src="profile/cards/link-4-light.svg" width="23%">
   </a>
 </p>
