@@ -19,10 +19,10 @@
     { "name": "miny-mart", "url": "https://github.com/your-username/miny-mart", "description": "E-commerce storefront with a custom brand palette and liquid glass styling.", "language": "HTML", "tags": ["ecommerce", "ui", "css"] }
   ],
   "links": [
-    { "label": "Instagram", "handle": "@your-handle", "url": "https://instagram.com/your-handle", "icon": "instagram" },
-    { "label": "GitHub", "handle": "@your-username", "url": "https://github.com/your-username", "icon": "github" },
-    { "label": "LinkedIn", "handle": "your-name", "url": "https://linkedin.com/in/your-name", "icon": "linkedin" },
-    { "label": "Email", "handle": "you@example.com", "url": "mailto:you@example.com", "icon": "mail" }
+    { "label": "Instagram", "handle": "@your-handle", "url": "https://www.instagram.com/ashishdass.i/", "icon": "instagram" },
+    { "label": "GitHub", "handle": "@your-username", "url": "https://github.com/ashish-cryptolix", "icon": "github" },
+    { "label": "LinkedIn", "handle": "your-name", "url": "https://www.linkedin.com/in/ashish-nain-71244044b/", "icon": "linkedin" },
+    { "label": "Email", "handle": "you@example.com", "url": "mailto:aiashish720@gmail.com", "icon": "mail" }
   ],
   "colors": {
     "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "ramp": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"] },
